@@ -1,0 +1,4 @@
+interface:
+  display_name: "word-2-srt"
+  short_description: "将整段口播稿或Word文档自然断句，去掉句末标点并生成SRT字幕"
+  default_prompt: "使用 $word-2-srt 将我的口播稿或Word文档按口播节奏断句，生成去掉每条末尾标点的SRT文件，无音频时估算时间轴。"
